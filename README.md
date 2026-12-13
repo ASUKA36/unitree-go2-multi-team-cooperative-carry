@@ -6,6 +6,15 @@ Two Go2 robots per team lift a half-round log. A frozen **low-level** policy tra
 
 This repository is **not** a full Isaac Lab install. Overlay the packages onto a working [IsaacLab-HARL](https://github.com/DIRECTLab/IsaacLab-HARL) tree (Isaac Sim / Isaac Lab 4.5 + the modified HARL fork).
 
+## Demos
+
+Open a link to play the clip on GitHub.
+
+| Clip | What it shows |
+|------|----------------|
+| [Low-level control](demos/low_level_control.mp4) | Speed task: Go2 pairs carry a half-round log and track bar velocity on a flat plane (41 s). |
+| [Cooperative carry](demos/cooperative_carry.mp4) | CenterYard task: two teams carry their logs from the south side through the mid-wall door (45 s). |
+
 ## Packages
 
 | Folder | Role | Gym task |
