@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go2 cooperative carry demos</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; background: #0d1117; color: #e6edf3; }
+    a { color: #58a6ff; }
+    video { width: 100%; background: #000; border-radius: 8px; }
+    section { margin: 2rem 0; }
+    p { color: #8b949e; }
+  </style>
+</head>
+<body>
+  <h1>Unitree Go2 multi-team cooperative carry</h1>
+  <section id="low-level">
+    <h2>Low-level control</h2>
+    <p>Speed task. Go2 pairs carry a half-round log and track bar velocity on a flat plane (41 s).</p>
+    <video src="low_level_control.mp4" controls playsinline preload="metadata"></video>
+  </section>
+  <section id="carry">
+    <h2>Cooperative carry</h2>
+    <p>CenterYard task. Two teams carry their logs from the south side through the mid-wall door (45 s).</p>
+    <video src="cooperative_carry.mp4" controls playsinline preload="metadata"></video>
+  </section>
+</body>
+</html>

@@ -8,12 +8,12 @@ This repository is **not** a full Isaac Lab install. Overlay the packages onto a
 
 ## Demos
 
-Open a link to play the clip on GitHub.
+Play the clips in the browser: [demo page](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/).
 
 | Clip | What it shows |
 |------|----------------|
-| [Low-level control](demos/low_level_control.mp4) | Speed task: Go2 pairs carry a half-round log and track bar velocity on a flat plane (41 s). |
-| [Cooperative carry](demos/cooperative_carry.mp4) | CenterYard task: two teams carry their logs from the south side through the mid-wall door (45 s). |
+| [Low-level control](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/#low-level) | Speed task: Go2 pairs carry a half-round log and track bar velocity on a flat plane (41 s). |
+| [Cooperative carry](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/#carry) | CenterYard task: two teams carry their logs from the south side through the mid-wall door (45 s). |
 
 ## Packages
 
