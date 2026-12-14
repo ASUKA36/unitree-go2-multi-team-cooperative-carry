@@ -12,8 +12,8 @@ Play the clips in the browser: [demo page](https://asuka36.github.io/unitree-go2
 
 | Clip | What it shows |
 |------|----------------|
+| [Cooperative carry](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/#carry) | CenterYard task: a demo of the successfully trained policy; two teams carry their logs from the south side through the mid-wall door (45 s). |
 | [Low-level control](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/#low-level) | Speed task: Go2 pairs carry a half-round log and track bar velocity on a flat plane (41 s). |
-| [Cooperative carry](https://asuka36.github.io/unitree-go2-multi-team-cooperative-carry/demos/#carry) | CenterYard task: two teams carry their logs from the south side through the mid-wall door (45 s). |
 
 ## Packages
 
